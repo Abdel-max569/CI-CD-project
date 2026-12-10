@@ -1,0 +1,20 @@
+# push main
+# Lancer les tests
+# build 
+# Push sur docker hub
+
+
+## Declencheurs
+
+on:
+  push:
+    branches: ['main']
+
+# Jobs
+Jobs:
+  build:
+    run-on: ubuntu-sli
+    steps:
+      # Step example
+      - name: Example
+      - run: echo My CI
