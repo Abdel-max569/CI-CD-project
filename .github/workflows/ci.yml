@@ -10,13 +10,12 @@ on:
   push:
     branches: ['main']
 
-# Jobs
-Jobs:
+jobs:
   build:
     runs-on: ubuntu-slim
     steps:
-      # Step example
       - name: Example
-        run: echo My CI
+        run: echo "My CI ecrit ca bien"
 
 
+        
