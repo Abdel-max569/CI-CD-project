@@ -17,4 +17,6 @@ Jobs:
     steps:
       # Step example
       - name: Example
-      - run: echo My CI
+        run: echo My CI
+
+
