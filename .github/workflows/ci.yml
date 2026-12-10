@@ -11,7 +11,7 @@ on:
     branches: ['main']
 
 jobs:
-  build:
+  exemple_job:
     runs-on: ubuntu-slim
     steps:
       # Step1
@@ -21,4 +21,10 @@ jobs:
       - name: Show ip 
         run: ip a  
 
+  # Test api
+  test_api:
+    runs-on: ubuntu-slim
+    steps:
+      - name: "Test api endpoint"
+        run:  node test.js
 
