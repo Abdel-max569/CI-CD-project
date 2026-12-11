@@ -38,4 +38,4 @@ jobs:
       - name: Verifier la validation du Dockerfile
         run:  docker build --check .
       - name: Construire l'image docker 
-        run:  docker build -t api:v1
+        run:  docker build -t api:v1 .
